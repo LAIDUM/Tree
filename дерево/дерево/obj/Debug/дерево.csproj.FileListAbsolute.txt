@@ -1,0 +1,24 @@
+C:\Users\laidu\OneDrive\Рабочий стол\дерево\дерево\bin\Debug\дерево.exe.config
+C:\Users\laidu\OneDrive\Рабочий стол\дерево\дерево\bin\Debug\дерево.exe
+C:\Users\laidu\OneDrive\Рабочий стол\дерево\дерево\bin\Debug\дерево.pdb
+C:\Users\laidu\OneDrive\Рабочий стол\дерево\дерево\obj\Debug\дерево.csproj.AssemblyReference.cache
+C:\Users\laidu\OneDrive\Рабочий стол\дерево\дерево\obj\Debug\дерево.Form1.resources
+C:\Users\laidu\OneDrive\Рабочий стол\дерево\дерево\obj\Debug\дерево.Form2.resources
+C:\Users\laidu\OneDrive\Рабочий стол\дерево\дерево\obj\Debug\дерево.Properties.Resources.resources
+C:\Users\laidu\OneDrive\Рабочий стол\дерево\дерево\obj\Debug\дерево.csproj.GenerateResource.cache
+C:\Users\laidu\OneDrive\Рабочий стол\дерево\дерево\obj\Debug\дерево.csproj.CoreCompileInputs.cache
+C:\Users\laidu\OneDrive\Рабочий стол\дерево\дерево\obj\Debug\дерево.exe
+C:\Users\laidu\OneDrive\Рабочий стол\дерево\дерево\obj\Debug\дерево.pdb
+C:\Users\laidu\OneDrive\Рабочий стол\дерево\дерево\obj\Debug\дерево.Form3.resources
+C:\всячина\партфолио\дерево\дерево\bin\Debug\дерево.exe.config
+C:\всячина\партфолио\дерево\дерево\bin\Debug\дерево.exe
+C:\всячина\партфолио\дерево\дерево\bin\Debug\дерево.pdb
+C:\всячина\партфолио\дерево\дерево\obj\Debug\дерево.csproj.AssemblyReference.cache
+C:\всячина\партфолио\дерево\дерево\obj\Debug\дерево.Form1.resources
+C:\всячина\партфолио\дерево\дерево\obj\Debug\дерево.Form2.resources
+C:\всячина\партфолио\дерево\дерево\obj\Debug\дерево.Form3.resources
+C:\всячина\партфолио\дерево\дерево\obj\Debug\дерево.Properties.Resources.resources
+C:\всячина\партфолио\дерево\дерево\obj\Debug\дерево.csproj.GenerateResource.cache
+C:\всячина\партфолио\дерево\дерево\obj\Debug\дерево.csproj.CoreCompileInputs.cache
+C:\всячина\партфолио\дерево\дерево\obj\Debug\дерево.exe
+C:\всячина\партфолио\дерево\дерево\obj\Debug\дерево.pdb
